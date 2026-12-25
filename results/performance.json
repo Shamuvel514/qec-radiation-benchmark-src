@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "processor": "x86_64"
+  },
+  "full_sweep": {
+    "separate": {
+      "seconds": 0.0030579460000126346,
+      "trials": 160000,
+      "trials_per_second": 52322702.88596951
+    },
+    "matrix": {
+      "seconds": 0.002123668999999495,
+      "trials": 160000,
+      "trials_per_second": 75341307.89687002
+    }
+  },
+  "naive_loop": {
+    "trials": 200000,
+    "seconds": 0.04275326699999482,
+    "trials_per_second": 4678005.075027932
+  },
+  "vectorised": {
+    "trials": 10000000,
+    "seconds": 0.12232390199999088,
+    "trials_per_second": 81750171.76937951
+  },
+  "speedup_vectorised_over_loop": 17.475434604758608
+}

@@ -1,0 +1,28 @@
+{
+  "seed": 20260703,
+  "p_values": [
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.08,
+    0.1,
+    0.15,
+    0.25
+  ],
+  "headline_p005": {
+    "uncoded_mean": 0.05075,
+    "uncoded_sd": 0.007524521317175703,
+    "coded_mean": 0.00685,
+    "coded_sd": 0.002833539724164998,
+    "gain": 7.408759124087592,
+    "gain_sd": 3.2555891041689327,
+    "z": -0.141166187503468,
+    "welch_p": 1.332322532117941e-18,
+    "theory_coded": 0.007250000000000001
+  },
+  "max_abs_z_original": 0.3521424508704688,
+  "max_abs_z_reproduction": 0.4221570275279545,
+  "all_theory_within_wilson_original": true,
+  "all_theory_within_wilson_reproduction": true
+}
